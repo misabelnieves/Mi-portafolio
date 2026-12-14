@@ -1,0 +1,13 @@
+PORTAFOLIO · MARÍA ISABEL NIEVES SOLÍS
+
+Para publicar esta versión, sustituye los archivos del repositorio por los de esta carpeta y conserva la carpeta actividades y la carpeta assets.
+
+Archivos:
+- index.html: página principal
+- actividades.html: listado de actividades
+- actividades/actividad-01.html: ficha de la actividad Padlet
+- style.css: estilos compartidos
+- script.js: menú y efectos discretos
+- assets/ondas.gif: animación decorativa
+
+La estructura, navegación y contenido se mantienen. Esta versión añade fotografías, una animación GIF local, transiciones suaves, efectos hover y una tipografía renovada. Las fotografías se cargan desde Unsplash y las fuentes desde Google Fonts, por lo que esas mejoras necesitan conexión a Internet.
