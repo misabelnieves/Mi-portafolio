@@ -1,13 +1,11 @@
-PORTAFOLIO · MARÍA ISABEL NIEVES SOLÍS
+PORTAFOLIO DE MARÍA ISABEL NIEVES SOLÍS
 
-Para publicar esta versión, sustituye los archivos del repositorio por los de esta carpeta y conserva la carpeta actividades y la carpeta assets.
+Estructura:
+- index.html: página principal con presentación, estudios, los 13 títulos/cursos del PDF, experiencia y competencias.
+- actividades.html: índice independiente de actividades.
+- actividades/actividad-01.html: página individual de la actividad de Padlet.
+- style.css: diseño común y adaptable a móvil.
+- script.js: menú móvil y año automático.
 
-Archivos:
-- index.html: página principal
-- actividades.html: listado de actividades
-- actividades/actividad-01.html: ficha de la actividad Padlet
-- style.css: estilos compartidos
-- script.js: menú y efectos discretos
-- assets/ondas.gif: animación decorativa
-
-La estructura, navegación y contenido se mantienen. Esta versión añade fotografías, una animación GIF local, transiciones suaves, efectos hover y una tipografía renovada. Las fotografías se cargan desde Unsplash y las fuentes desde Google Fonts, por lo que esas mejoras necesitan conexión a Internet.
+Para publicar: sustituye en la raíz del repositorio los archivos anteriores por estos archivos y conserva la carpeta actividades.
+La tipografía utiliza Google Fonts (DM Sans y Playfair Display); si no hay conexión, se muestran fuentes alternativas locales.
