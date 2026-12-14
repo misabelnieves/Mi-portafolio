@@ -66,3 +66,62 @@ body{font-family:var(--sans);letter-spacing:-.012em}
 @media(max-width:900px){.hero{gap:38px}.section-inner{grid-template-columns:135px minmax(0,1fr);gap:32px}.timeline{gap:0 12px}.course-grid{gap:10px}.course-group{padding:14px}}
 @media(max-width:760px){.hero{padding-top:52px}.hero-photo{height:320px;box-shadow:12px 12px 0 #e9ede6}.section-inner{display:block}.timeline{grid-template-columns:1fr}.timeline-row{min-height:0}.course-grid{grid-template-columns:1fr}.course-group{padding:15px 16px}.course{grid-template-columns:100px minmax(0,1fr)}.section{padding:52px 0}.section.soft{padding:52px 0}.photo-stamp{font-size:8px}.hero-foot{gap:12px}.hero-foot span:last-child{text-align:right}}
 .section.soft{display:block}
+
+
+/* Corrección de maquetación: evitar columnas estrechas y texto superpuesto */
+#formacion .section-inner {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 58px;
+  align-items: start;
+}
+#formacion .section-inner > div:last-child { min-width: 0; width: 100%; }
+#formacion .timeline {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+#formacion .timeline-row {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 22px 18px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255,255,255,.55);
+  overflow: visible;
+}
+#formacion .timeline-row > div { min-width: 0; }
+#formacion .timeline-row h3, #formacion .timeline-row p {
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+#formacion .course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  gap: 16px;
+}
+#formacion .course-group { min-width: 0; width: 100%; }
+#formacion .course { grid-template-columns: 105px minmax(0, 1fr); }
+#formacion .course > div:last-child { min-width: 0; }
+#formacion .course h5, #formacion .course p { overflow-wrap: break-word; }
+@media (max-width: 1050px) {
+  #formacion .section-inner { display: block; }
+  #formacion .section-label { margin-bottom: 18px; }
+  #formacion .timeline-row { grid-template-columns: 125px minmax(0, 1fr); gap: 18px; }
+}
+@media (max-width: 760px) {
+  #formacion .section-inner { display: block; }
+  #formacion .timeline-row { grid-template-columns: 1fr; gap: 6px; padding: 18px 14px; }
+  #formacion .course-grid { grid-template-columns: minmax(0, 1fr); }
+  #formacion .course { grid-template-columns: 95px minmax(0, 1fr); gap: 12px; }
+}
