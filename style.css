@@ -20,3 +20,49 @@
 .three-groups .field-grid{display:grid;grid-template-columns:1fr;gap:12px}
 @media(max-width:900px){.three-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.three-groups{grid-template-columns:1fr}}
+
+/* Maquetación de formación complementaria: ámbitos en filas horizontales */
+.three-groups{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:0;
+  margin-top:28px;
+  border-top:1px solid var(--line);
+}
+.three-groups .field-group{
+  display:grid;
+  grid-template-columns:minmax(190px, .72fr) minmax(0, 2fr);
+  gap:28px;
+  align-items:start;
+  padding:25px 0;
+  border-bottom:1px solid var(--line);
+}
+.three-groups .field-group h4{
+  font-size:12px;
+  line-height:1.55;
+  letter-spacing:1.1px;
+  margin:2px 0 0;
+  padding:0;
+  border:0;
+  max-width:220px;
+}
+.three-groups .field-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+.three-groups .field-card{
+  padding:14px 16px;
+  background:rgba(255,255,255,.48);
+}
+.three-groups .field-card h5{font-size:15px;line-height:1.38}
+.three-groups .field-card p{font-size:11px}
+.three-groups .field-card .course-hours{font-size:9px;letter-spacing:.7px}
+@media(max-width:850px){
+  .three-groups .field-group{grid-template-columns:1fr;gap:14px}
+  .three-groups .field-group h4{max-width:none}
+}
+@media(max-width:560px){
+  .three-groups .field-grid{grid-template-columns:1fr}
+  .three-groups .field-group{padding:21px 0}
+}
